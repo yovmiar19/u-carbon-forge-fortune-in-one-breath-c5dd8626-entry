@@ -1,0 +1,1 @@
+{"description":"Fortune in One Breath — one fortune cookie line of wisdom for a person living in 2026","engines":{"node":">=22"},"license":"MIT","name":"u-carbon-forge-fortune-in-one-breath-c5dd8626-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
